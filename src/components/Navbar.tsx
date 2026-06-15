@@ -25,14 +25,14 @@ export default function Navbar() {
       initial={{ y: -50, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "py-4" : "py-6"
+      className={`fixed top-0 left-0 right-0 z-50 backdrop-blur-md border-b transition-all duration-300 ${
+        scrolled
+          ? "py-4 bg-black/70 border-white/10 shadow-[0_10px_30px_rgba(0,0,0,0.5)]"
+          : "py-6 bg-black/50 border-transparent"
       }`}
     >
       <div className="max-w-7xl mx-auto px-6">
-        <nav className={`w-full glass-panel rounded-full px-6 py-3 flex items-center justify-between transition-all duration-300 ${
-          scrolled ? "shadow-[0_10px_30px_rgba(0,0,0,0.8)] border-white/10 bg-space-black/80" : "border-white/5 bg-space-black/40"
-        }`}>
+        <nav className="w-full flex items-center justify-between">
           {/* Logo */}
           <a href="#" className="flex items-center space-x-2 group">
             <span className="w-8 h-8 rounded-lg bg-gradient-to-tr from-neon-purple to-neon-cyan flex items-center justify-center font-bold text-black text-sm tracking-wider">
